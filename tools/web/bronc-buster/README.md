@@ -72,7 +72,7 @@ See `src/` — single C source files, self-contained (BSD sockets, no external l
 
 | Version | File | Source | Internal date | Notes |
 | --- | --- | --- | --- | --- |
-| v1.0 | `cgiscan.c` | [hackersclub.com via Wayback](https://web.archive.org/web/20001202132800/http://www.hackersclub.com/km/files/c_scripts/cgiscan.c) (found by Mike Shema) | Jan 1999 | Single C file; 21 CGI checks; HTTP/1.0; detects on **absence** of `404`; no request delays; banner `... of LoU - Jan 1999` |
+| v1.0 | `cgiscan.c` | [hackersclub.com via Wayback](https://web.archive.org/web/20001202132800/http://www.hackersclub.com/km/files/c_scripts/cgiscan.c)| Jan 1999 | Single C file; 21 CGI checks; HTTP/1.0; detects on **absence** of `404`; no request delays; banner `... of LoU - Jan 1999` |
 | Updated Feb 1999 | `cgiscan_feb99.c` | Packet Storm [id/12206](https://packetstormsecurity.com/files/12206/) | Jan 1999, Updated Feb 1999 | 23 CGI checks (adds `args.bat`, `uploader.exe`); `200`-substring detection; `sleep 2` between requests |
 
 ### Wanted
